@@ -1,0 +1,127 @@
+:root {
+    --primary-color:rgb(255, 74, 32);
+    --primary-hover:rgb(236, 27, 0);
+    --text-dark: #2d3436;
+    --bg-light: #f7f9fc;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+.card {
+
+    height: auto; 
+}
+@media (min-width: 992px) {
+    .card .row > div {
+        height: 100%; 
+    }
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+
+.bg-opacity-90 {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(5px); 
+}
+
+
+.nav-tabs .nav-link.custom-tab {
+    color: #b2bec3;
+    font-weight: 600;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding-bottom: 10px;
+}
+.bgg {
+
+background-color:rgb(255, 105, 0) ;
+
+}
+.nav-tabs .nav-link.custom-tab:hover,
+.nav-tabs .nav-link.custom-tab.active {
+    color:rgb(43, 43, 43);
+}
+.nav-tabs .nav-link.custom-tab.active {
+    border-bottom-color: var(--primary-color);
+}
+
+
+.ingredient-number-solid {
+    background-color:rgb(255, 105, 0);
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+
+.nutrition-card {
+    background-color: #eee;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+
+.badge-soft {
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    margin-right: 5px;
+}
+.badge-soft.blue { background-color: #e3f2fd; color: #2196f3; }
+.badge-soft.purple { background-color: #f3e5f5; color: #9c27b0; }
+
+
+.btn-danger {
+    background-color: var(--primary-color);
+    border: none;
+    transition: 0.3s;
+}
+.btn-danger:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgb(255, 105, 0) ;
+}
+
+
+.recipe-column-left {
+    min-height: 350px; 
+}
+
+
+
+@media (min-width: 992px) {
+    .recipe-column-left {
+        
+        height: 100%; 
+        
+        
+        min-height: 500px; 
+    }
+}
+
+.overlay-glass {
+    background-color: rgba(255, 255, 255, 0.95); 
+    backdrop-filter: blur(5px); 
+}
+
+
+.z-1 {
+    z-index: 1;
+}
